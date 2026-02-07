@@ -1,0 +1,33 @@
+
+Model Training Summary
+=====================
+Dataset: 7043 rows, 21 columns
+Churn Rate: 26.54%
+Test Set Size: 1409 samples (20.0% of total)
+Training Set (after SMOTE): 8278 samples
+
+Model: RandomForestClassifier
+- n_estimators: 200
+- max_depth: None
+- min_samples_split: 2
+- min_samples_leaf: 1
+- class_weight: balanced
+
+Performance Metrics:
+- Accuracy: 0.7800 (78.00%)
+- AUC Score: 0.8218 (82.18%)
+- Precision: 0.5889 (58.89%)
+- Recall: 0.5668 (56.68%)
+- F1-Score: 0.5777 (57.77%)
+
+Top Features:
+           feature  importance
+17  MonthlyCharges    0.144426
+18    TotalCharges    0.141317
+14        Contract    0.133655
+4           tenure    0.124427
+8   OnlineSecurity    0.076796
+
+Confusion Matrix:
+[[887 148]
+ [162 212]]
